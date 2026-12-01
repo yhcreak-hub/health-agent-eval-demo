@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+reports/.llm_judge_cache/
+reports/llm_judge_single_*.json
+reports/llm_judge_single_*.html
+reports/llm_judge_batch_*.json
+reports/llm_judge_batch_*.html
+.env

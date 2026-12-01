@@ -1,0 +1,14 @@
+{
+  "harness": "health-agent-eval-demo",
+  "run_id": "health-20261201",
+  "uploaded_at": "2026-12-01T05:19:19.498489+00:00",
+  "base_url": "http://localhost:3000",
+  "credentials_source": "env_file",
+  "trace_count": 76,
+  "judge_case_count": 10,
+  "versions": [
+    "v1",
+    "v2"
+  ],
+  "case_filter": null
+}

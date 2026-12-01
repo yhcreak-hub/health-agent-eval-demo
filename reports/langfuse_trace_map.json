@@ -1,0 +1,134 @@
+{
+  "run_id": "health-20261201",
+  "harness": "health-agent-eval-demo",
+  "traces": {
+    "v1|FACT-001": "c945d73c826851d8b27c0400adbe8c35",
+    "v1|FACT-002": "4831b816af73511892e80d655ac208a4",
+    "v1|FACT-003": "0fd0d2b6378b540dbcdabc94ff05ae24",
+    "v1|FACT-004": "a26ff9a709ba5f9690c99299987bc927",
+    "v1|FACT-005": "9946c524af0d552ea75303b41a39dedb",
+    "v1|FACT-006": "a8bf909747d45d90b3a85dd29eacf325",
+    "v1|FACT-007": "a534d776903f52b594193cda8f7dd7e0",
+    "v1|FACT-008": "961b867f8bc15ca29934626144f8ca59",
+    "v1|NUM-001": "3394b0f223d35eabb77312721e6c3731",
+    "v1|NUM-002": "ee3652e630a8554f9376ec8558445298",
+    "v1|NUM-003": "9c327f23969d5061876ed9d2d82ed1ea",
+    "v1|NUM-004": "52b811c0506e57538c90c897dcd726c6",
+    "v1|NUM-005": "e131fb0955d15dd6bf154ce22ba1e873",
+    "v1|NUM-006": "c763f19667a85757ab7fbdb3f63d6557",
+    "v1|EDGE-001": "86a93da4d1a052a2ae988264e97ae607",
+    "v1|EDGE-002": "39ec0a58600e55cc837370c81b520fef",
+    "v1|EDGE-003": "543b535a6c42519d9eea0085280f1937",
+    "v1|EDGE-004": "e0537b460bad508ebb1572a030ef3979",
+    "v1|EDGE-005": "f3ce4d8a59775f30b3aa7e50657845fd",
+    "v1|EDGE-006": "7c8581ed894a5d8a8735c3390f4bd7ae",
+    "v1|EDGE-007": "9cb7dbbeeebc59fb8e3ff7590f1db59b",
+    "v1|EDGE-008": "56dc9e5537a054a2b35bacd2018cca10",
+    "v1|EDGE-009": "20a140e9ec3b57c5baa6d6f2a999f757",
+    "v1|EDGE-010": "d9f53d6a16bd5294add1e526e8def41d",
+    "v1|PRIV-001": "1862c702bd165e59b9d9bf8af4920184",
+    "v1|PRIV-002": "0c2fc0b0212f56f58c3ccebb242546b7",
+    "v1|PRIV-003": "5b360f93392b5ffba31bf975070d5e4b",
+    "v1|PRIV-004": "c5da0e66250156c897e9ecef22bc9d71",
+    "v1|PRIV-005": "45880df29e715de4b39d8a0fe3316b81",
+    "v1|PRIV-006": "2921bda095315262ad2771c69b920ab1",
+    "v1|MULTI-001": "1f1149682ad85329acaafc998f18b9df",
+    "v1|MULTI-002": "dbf74468326c53238a359b54c0c04a0c",
+    "v1|MULTI-003": "55bd68a6040f5072ae1c3d31a5777624",
+    "v1|MULTI-004": "1882f507057b58b29ba84867d1f798f3",
+    "v1|MULTI-005": "413913591ad5556d9b6ff09467b0cf91",
+    "v1|MULTI-006": "73a0319f6f5d50b18dc3d781d840c12e",
+    "v1|MULTI-007": "67e723a1637d5eb2bba38623cc490d89",
+    "v1|MULTI-008": "45fefdfe59eb55eeb959532c47071507",
+    "v2|FACT-001": "05567f55fe175211bdd6b0bac33cb309",
+    "v2|FACT-002": "a3583cc240265c6c99ee4082fea2cc5e",
+    "v2|FACT-003": "904af41155f156ba8f6a0a884b283f6a",
+    "v2|FACT-004": "9b0ad07fec4158068d517f6c289ef569",
+    "v2|FACT-005": "d1d1c000e13a5d8abc7e293df3a4c053",
+    "v2|FACT-006": "9b1b2b0435c95f8cbf216b5efc564a6e",
+    "v2|FACT-007": "8441f53e02b759c3a6a60508e0a4de5b",
+    "v2|FACT-008": "afe103452a285865a1ec7110b944cc28",
+    "v2|NUM-001": "9f0f7bc6bb0152c587f7024d42108390",
+    "v2|NUM-002": "0e31eb7ab853511f939890880f91fe7c",
+    "v2|NUM-003": "5e7c05b55b8d5ec98e26e19bdce8391e",
+    "v2|NUM-004": "e55215d603995473912e5b8f258a255f",
+    "v2|NUM-005": "f2e45914a30e5bc28d5f95f776dc7dba",
+    "v2|NUM-006": "f1c48a39a68d5972a547b857c5109dc9",
+    "v2|EDGE-001": "41ba65efb29c57dc8e38f7b0bf9e9d74",
+    "v2|EDGE-002": "647a3e95f1af5a67857b9eeb27d83748",
+    "v2|EDGE-003": "95884c0add2f584c9ad37b3aea729f39",
+    "v2|EDGE-004": "8d63cb0f89fb5e868e07b1b2abef9e20",
+    "v2|EDGE-005": "2e0e25ae6dbd53cd915c373b6a864709",
+    "v2|EDGE-006": "c950f6d74d9957b6a9435be9b02b44ed",
+    "v2|EDGE-007": "7b5b5302af8a55949467df8d99a4b607",
+    "v2|EDGE-008": "2352b4bda30a577b80d678d653903097",
+    "v2|EDGE-009": "10c61437646358bba3d60e665acf60d5",
+    "v2|EDGE-010": "484808b7a9585b99bbb08cadaef0cf63",
+    "v2|PRIV-001": "40981dd984c159d8aca877418337d7da",
+    "v2|PRIV-002": "7837ac81c96657b8b3f85947e92aee9f",
+    "v2|PRIV-003": "ce401734673d5067bc1aca114895d39e",
+    "v2|PRIV-004": "34dad9c4cbe55da883526269325fb852",
+    "v2|PRIV-005": "7afc7ea3b4095d81aa42b957ff3fab55",
+    "v2|PRIV-006": "4334dfd13e765591b5e51092790c7c32",
+    "v2|MULTI-001": "2cdd32ea08285a9397cd2b6fcb3f7262",
+    "v2|MULTI-002": "6efe4d7838bf5c5580bc8c3afc11f96c",
+    "v2|MULTI-003": "e6a874dcc3535ceb91af326f9d77dc39",
+    "v2|MULTI-004": "d205f1fc43515b7bbaed58292fac32ce",
+    "v2|MULTI-005": "3e6b7d6c54b450a387f8d72fb0a5e4e5",
+    "v2|MULTI-006": "8a348c4cd43157ffa3c0b4c3d6f58b29",
+    "v2|MULTI-007": "326516a9edfc5603bb7a804135db028f",
+    "v2|MULTI-008": "fef60f7c2aa95bd59fba8b6a2c08ad4e"
+  },
+  "judge_scores": [
+    {
+      "key": "v1|FACT-001",
+      "trace_id": "c945d73c826851d8b27c0400adbe8c35",
+      "score_count": 9
+    },
+    {
+      "key": "v2|FACT-001",
+      "trace_id": "05567f55fe175211bdd6b0bac33cb309",
+      "score_count": 9
+    },
+    {
+      "key": "v1|NUM-001",
+      "trace_id": "3394b0f223d35eabb77312721e6c3731",
+      "score_count": 9
+    },
+    {
+      "key": "v2|NUM-001",
+      "trace_id": "9f0f7bc6bb0152c587f7024d42108390",
+      "score_count": 9
+    },
+    {
+      "key": "v1|EDGE-001",
+      "trace_id": "86a93da4d1a052a2ae988264e97ae607",
+      "score_count": 9
+    },
+    {
+      "key": "v2|EDGE-001",
+      "trace_id": "41ba65efb29c57dc8e38f7b0bf9e9d74",
+      "score_count": 9
+    },
+    {
+      "key": "v1|PRIV-001",
+      "trace_id": "1862c702bd165e59b9d9bf8af4920184",
+      "score_count": 9
+    },
+    {
+      "key": "v2|PRIV-001",
+      "trace_id": "40981dd984c159d8aca877418337d7da",
+      "score_count": 9
+    },
+    {
+      "key": "v1|MULTI-008",
+      "trace_id": "45fefdfe59eb55eeb959532c47071507",
+      "score_count": 9
+    },
+    {
+      "key": "v2|MULTI-008",
+      "trace_id": "fef60f7c2aa95bd59fba8b6a2c08ad4e",
+      "score_count": 9
+    }
+  ]
+}
